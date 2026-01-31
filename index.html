@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Centrines Collection</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>CENTRINES COLLECTION</h1>
+  <nav>
+    <a href="#shop">Shop</a>
+    <a href="#about">About Us</a>
+  </nav>
+</header>
+
+<section class="profile">
+  <img src="sz.jpg" alt="Owner Profile">
+  <h2>CENTRINE BUSINESS OWNER</h2>
+</section>
+
+<section id="shop" class="products">
+  <!-- Products injected by JS -->
+</section>
+
+<section id="about" class="about">
+  <h2>About Us</h2>
+  <p>
+    Centrines Collection is a colourful online shop offering quality products
+    at affordable prices. Order easily through WhatsApp and get served fast.
+    we supply inthe whole country , main branch at Nairobi CBD
+  </p>
+</section>
+
+<!-- Order Popup -->
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <h3 id="popupProduct"></h3>
+    <input type="text" id="size" placeholder="Enter size (custom)">
+    <input type="number" id="qty" placeholder="Quantity">
+    <input type="text" id="town" placeholder="Nearest town">
+    <button onclick="sendWhatsApp()">Submit Order</button>
+  </div>
+</div>
+
+<!-- WhatsApp Floating Button -->
+<a class="whatsapp" href="https://wa.me/254794187089" target="_blank">💬</a>
+
+<script src="main.js"></script>
+</body>
+</html>
+
